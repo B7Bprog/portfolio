@@ -1,6 +1,7 @@
-import { Box, Container, Typography, Link } from "@mui/material";
+import { Box, Container, Typography } from "@mui/material";
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear();
   return (
     <Box
       component="footer"
@@ -22,43 +23,15 @@ export default function Footer() {
           }}
         >
           <Typography variant="h6" component="div" sx={{ fontWeight: 700 }}>
-            Classic Cuts
+            Bills Calculator
           </Typography>
 
           <Typography
             variant="body2"
             sx={{ textAlign: { xs: "center", md: "left" } }}
           >
-            © {new Date().getFullYear()} Classic Cuts Barbershop. All rights
-            reserved.
+            © {currentYear} For more than 3 days away from home
           </Typography>
-
-          <Box sx={{ display: "flex", gap: 3, pb: 2 }}>
-            <Link
-              href="/privacy"
-              color="inherit"
-              underline="hover"
-              variant="body2"
-            >
-              Privacy
-            </Link>
-            <Link
-              href="/terms"
-              color="inherit"
-              underline="hover"
-              variant="body2"
-            >
-              Terms
-            </Link>
-            <Link
-              href="/contact"
-              color="inherit"
-              underline="hover"
-              variant="body2"
-            >
-              Contact
-            </Link>
-          </Box>
         </Box>
       </Container>
     </Box>

@@ -6,33 +6,38 @@ import Footer from "./Footer";
 import { ThemeProvider } from "@mui/material/styles";
 import { CssBaseline } from "@mui/material";
 import theme from "../theme";
-import { useState, useEffect } from "react";
+import { NoSsr } from "@mui/material";
 
 export default function Layout({ children }) {
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
-
   return (
-    <>
+    <NoSsr>
       <ThemeProvider theme={theme}>
         <CssBaseline />
-        <Header />
-        {mounted && (
+
+        <Box
+          sx={{
+            display: "flex",
+            flexDirection: "column",
+            minHeight: "100vh",
+          }}
+        >
+          <Header />
+
           <Box
             component="main"
             sx={{
-              minHeight: "100vh",
+              flex: 1,
               mt: 7,
               display: "flex",
               flexDirection: "column",
             }}
           >
             {children}
-            <Footer />
           </Box>
-        )}
+
+          <Footer />
+        </Box>
       </ThemeProvider>
-    </>
+    </NoSsr>
   );
 }
