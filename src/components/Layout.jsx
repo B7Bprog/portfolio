@@ -18,7 +18,7 @@ export default function Layout({ children }) {
           sx={{
             display: "flex",
             flexDirection: "column",
-            minHeight: "100vh",
+            minHeight: "100dvh",
           }}
         >
           <Header />
@@ -26,8 +26,10 @@ export default function Layout({ children }) {
           <Box
             component="main"
             sx={{
-              flex: 1,
+              // flex: 1,
               mt: 7,
+              minHeight: "calc(100dvh - 64px - 80px)",
+              pb: "20px",
               display: "flex",
               flexDirection: "column",
             }}
