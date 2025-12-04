@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <Box
         sx={{
-          backgroundImage: "url(/images/euros2.jpg)",
+          backgroundImage: "url(/images/euros.jpg)",
           backgroundSize: "cover",
           backgroundPosition: "center",
           height: "20vh",
