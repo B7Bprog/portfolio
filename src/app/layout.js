@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Your Barbershop Name",
-  description: "Premium barber experience",
+  title: "Bills Calculator App",
+  description: "Calculate for 2 people",
 };
 
 export default function RootLayout({ children }) {
