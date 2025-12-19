@@ -23,14 +23,14 @@ export default function Footer() {
           }}
         >
           <Typography variant="h6" component="div" sx={{ fontWeight: 700 }}>
-            Bills Calculator
+            Professional Portfolio
           </Typography>
 
           <Typography
             variant="body2"
             sx={{ textAlign: { xs: "center", md: "left" } }}
           >
-            © {currentYear} For more than 3 days away from home
+            © {currentYear} Precision in practice
           </Typography>
         </Box>
       </Container>

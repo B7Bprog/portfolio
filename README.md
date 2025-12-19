@@ -1,1 +1,1 @@
-# Bills calculator for two people
+# Béla Bertalan - Professional Portfolio

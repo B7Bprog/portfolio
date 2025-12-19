@@ -43,7 +43,7 @@ export default function Header() {
               color: "inherit",
             }}
           >
-            Bills Calculator
+            Béla Bertalan
           </Typography>
         </Toolbar>
       </AppBar>

@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Bills Calculator App",
-  description: "Calculate for 2 people",
+  title: "Béla Bertalan - Portfolio App",
+  description: "Professional Portfolio",
 };
 
 export default function RootLayout({ children }) {
