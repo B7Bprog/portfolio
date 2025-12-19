@@ -54,6 +54,11 @@ const ImageCarousel = () => {
       title: "",
       description: "",
     },
+    {
+      img: "/images/gopro2.jpg",
+      title: "",
+      description: "",
+    },
   ];
 
   // const carouselItems = [

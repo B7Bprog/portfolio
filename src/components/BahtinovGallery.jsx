@@ -4,13 +4,13 @@ const BahtinovGallery = () => {
   const itemData = [
     {
       img: "/images/bahtinov_mask_ready_1.jpg",
-      title: "3D Printed Binaural Microphone V1",
-      description: "Designed to be mounted on SLR/DSLR cameras",
+      title: "3D Printed Bahtinov Mask",
+      description: "Designed in Tinkercad, printed with Bambu Lab system",
     },
     {
       img: "/images/bahtinov_mask_ready_2.jpg",
-      title: "3D Printed Binaural Microphone V2",
-      description: "Designed to be mounted on GoPro action cameras",
+      title: "",
+      description: "",
     },
   ];
 

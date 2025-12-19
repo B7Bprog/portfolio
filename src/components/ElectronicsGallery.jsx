@@ -4,8 +4,9 @@ const ElectronicsGallery = () => {
   const itemData = [
     {
       img: "/images/lab.jpg",
-      title: "3D Printed Binaural Microphone V1",
-      description: "Designed to be mounted on SLR/DSLR cameras",
+      title: "My Home Lab",
+      description:
+        "Measuring equipment for testing circuits and production builds",
     },
   ];
 

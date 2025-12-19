@@ -4,8 +4,9 @@ const DovetailGallery = () => {
   const itemData = [
     {
       img: "/images/dovetail.jpg",
-      title: "3D Printed Binaural Microphone V1",
-      description: "Designed to be mounted on SLR/DSLR cameras",
+      title: "3D printed dovetail telescope mount",
+      description:
+        "I designed and printed this bracket to hold telescopes on a mount",
     },
   ];
 
